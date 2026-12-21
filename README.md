@@ -49,6 +49,8 @@
 
 ## 📌 Top Projects
 
+🔹 [**JobLeLe**](https://joblele.in/) – A free job board I built for early-career developers in India, with [interview prep guides](https://joblele.in/blog) and a [fresher tech hiring snapshot](https://joblele.in/insights/fresher-tech-hiring-india).  
+
 🔹 [**MoneyRush**](https://money-rush.vercel.app/) – Personal finance and budgeting app with AI features  
 🔹 [**Showlog**](https://showlog.vercel.app/) – Admin CRUD-based product catalog  
 🔹 [**Quizzer**](https://aditya-chawla-20.github.io/Quizzer/main.html) – JavaScript-based quiz game  
